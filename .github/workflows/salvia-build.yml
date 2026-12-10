@@ -1,6 +1,6 @@
 name: salvia-build
 
-# Builds the aether binary alone, without Tor, Psiphon or the pluggable
+# Builds the aether binary alone (rebuild attempt 2), without Tor, Psiphon or the pluggable
 # transports, for SalviaVPN's WARP engine: one archive per platform with
 # the binary and its licenses, and SHA256SUMS.txt. A tag salvia-v* (for
 # example salvia-v2.4.0-1) publishes them as a release; "Run workflow" or a
